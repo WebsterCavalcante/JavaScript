@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos DOM</title>
+    <style>
+        body {
+            background-color: rgb(27, 18, 18);
+            font-family: 'Courier New', Courier, monospace;
+            color: brown;
+            font-size: 14pt;
+        }
+        div#area {
+            background-color: black;
+            color: red;
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div id="area">
+        Interaja...
+    </div>
+    <script>
+        var area = window.document.querySelector('div#area');
+        area.addEventListener('click', clicar);
+        area.addEventListener('mouseenter', entrar);
+        area.addEventListener('mouseout', sair);
+        function clicar() {
+            area.innerHTML = 'Clicou!';
+            area.style.background = 'red';
+            area.style.color = 'black';
+        }
+        function entrar() {
+            area.innerHTML = 'Entrou!';
+        }
+        function sair() {
+            area.innerHTML = 'Saiu!';
+            area.style.background = 'black';
+            area.style.color = 'red';
+        }
+    </script>
+</body>
+</html>

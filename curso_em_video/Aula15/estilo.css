@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    font-family: Roboto;
+    color: white;
+}
+header{
+    text-align: center;
+}
+section{
+    background-color: white;
+    color:black;
+    border-radius: 10px;
+    width: 500px;
+    padding: 15px;
+    margin: auto;
+    box-shadow: 5px 5px 5px rgba(128, 0, 128, 0.76);
+}
+div{
+    text-align: center;
+}
+#res {
+    text-align: center;
+    
+}
+footer{
+    text-align: center;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Números</title>
+    <style>
+        body {
+            background-color: rgb(27, 18, 18);
+            font-family: 'Courier New', Courier, monospace;
+            color: brown;
+            font-size: 14pt;
+        }
+        div#area {
+            background-color: black;
+            color: red;
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" name="txt_numero1" id="txt_numero1"> +
+    <input type="number" name="txt_numero2" id="txt_numero2">
+    <input type="button" value="Somar" onclick="somar()">
+    <div id="res">Resultado</div>
+    <script>
+        function somar() {
+            var num1 = Number(window.document.querySelector('input#txt_numero1').value);
+            var num2 = Number(window.document.querySelector('input#txt_numero2').value);
+            var resposta = window.document.querySelector('div#res');
+            resposta.innerHTML = `${num1 + num2}`;
+
+        }
+    </script>
+</body>
+</html>

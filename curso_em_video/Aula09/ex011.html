@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Natal</title>
+    <style>
+        body {
+            background-color: rgb(27, 18, 18);
+            font-family: 'Courier New', Courier, monospace;
+            color: brown;
+            font-size: 14pt;
+        }
+        div#area {
+            background-color: black;
+            color: red;
+            height: 200px;
+            width: 200px;
+            text-align: center;
+            line-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sistema dde Nacionalidade</h1>
+    país de origem: <input type="text" name="Nacionalidade" id="Nacionalidade">
+    
+    <input type="button" value="Verificar" onclick="patria()">
+    <div id="res">
+
+    </div>
+    <script>
+        function patria() {
+            var pais = window.document.querySelector('input#Nacionalidade').value;
+            var resposta = window.document.querySelector('div#res');
+            if (pais == 'Brasil' || pais == 'brasil'){
+                resposta.innerHTML = 'é Brasileiro!';
+            }else {
+                resposta.innerHTML = 'é Extrangeiro!';
+            }
+        }
+    </script>
+</body>
+</html>
